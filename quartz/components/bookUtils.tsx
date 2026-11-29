@@ -47,9 +47,7 @@ export function byYearReadDescending(f1: QuartzPluginData, f2: QuartzPluginData)
     const order1 = f1.frontmatter?.series_order as number | undefined
     const order2 = f2.frontmatter?.series_order as number | undefined
     if (order1 !== undefined && order2 !== undefined && order1 !== order2) {
-      const ascending =
-        f1.frontmatter?.series_sort === "ascending" && f2.frontmatter?.series_sort === "ascending"
-      return ascending ? order1 - order2 : order2 - order1
+      return order2 - order1
     }
   }
 
