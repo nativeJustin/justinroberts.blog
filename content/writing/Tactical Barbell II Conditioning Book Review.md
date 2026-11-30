@@ -22,5 +22,3 @@ What I liked about this book was how prescriptive it was. It gives you actual wo
 My biggest criticism is that a lot of the information felt pretty general. There are plenty of workouts and different ways to structure your training, which is useful, but I didn’t necessarily walk away feeling like I’d learned a whole lot of new information.
 
 That being said, I think the two books together provide a good foundation for someone who wants to be strong and well-conditioned.
-
-Rating: 3/5
