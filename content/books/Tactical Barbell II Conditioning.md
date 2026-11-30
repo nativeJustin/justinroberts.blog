@@ -7,8 +7,10 @@ genre: Fitness
 series: Tactical Barbell
 series_order: 2
 year_read: 2026
+rating: 3
 status: read
-review_pending: true
+reviewed: true
+review: writing/Tactical-Barbell-II-Conditioning-Book-Review
 cover: "covers/tbbc.webp"
 ---
 
