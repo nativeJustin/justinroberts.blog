@@ -253,7 +253,7 @@ export function renderPage(
                 </div>
               </div>
               <Content {...componentData} />
-              {slug !== "writing/index" && <hr />}
+              {!["writing/index", "about", "share"].includes(slug) && <hr />}
               <div class="page-footer">
                 {afterBody.map((BodyComponent) => (
                   <BodyComponent {...componentData} />
