@@ -18,7 +18,7 @@ Every week that goes by without them using your product is another week they're 
 
 ## Implementation is a continuation of discovery
 
-One of the things I've noticed working with customers is how large the gap can be between leadership's understanding of a problem and the reality of the people on the front lines dealing with it.
+There can be a pretty significant gap between how a business problem is understood at the leadership level and how it's experienced by the people dealing with it every day.
 
 I think leadership often has the best intentions. They want to solve problems for their employees and free them up to focus on other areas of the business. But they don't always have a complete understanding of the processes they're trying to improve.
 
@@ -31,7 +31,7 @@ A lot of my conversations with customers look something like this:
 - What would happen if we did it differently?
 - Why wouldn't that work for your business?
 
-Sometimes a customer has an idea of how something should be built, and I disagree with them. Part of my job is to challenge them on that and explain why I think there's a better way of achieving the outcome they're looking for.
+Sometimes I disagree with a proposed solution, even when we're aligned on the outcome we're trying to achieve. Part of my job is to talk through those differences and explain why I think there's a better way of getting there.
 
 I don't want to spend time replicating an inefficient business process just because that's how they've always done it.
 
@@ -41,7 +41,7 @@ Your understanding of a business when the contract is signed is rarely going to 
 
 ## Crawl, walk, run
 
-I started thinking more about this approach while working on some larger implementations with pilot customers.
+I started thinking more about this approach while working on larger software implementations.
 
 Taking on an entire business at once is a beast. There's a lot to build, a lot of people to work with, and a lot of assumptions you're making along the way.
 
@@ -49,7 +49,7 @@ At some point, I started asking myself why we were waiting to get the product in
 
 Why wait until the end of an implementation to find out that we've been solving the wrong problem?
 
-Some of the customers I work with have smaller divisions within their business, and I like to use those as an entry point. Let's build out what we need to build for that division and get somebody at the company using the product.
+When a business has multiple divisions, I like the idea of using a smaller division as an entry point. Let's build out what we need to build for that division and get somebody at the company using the product.
 
 This allows me to take more of a forward-deployed approach. I can understand problems at a more granular level, work closely with the people experiencing them, and quickly iterate on their feedback.
 
@@ -116,7 +116,7 @@ It takes critical thinking and creativity to take a problem that's specific to o
 
 ## Measuring what actually matters
 
-Every customer is a snowflake.
+Every customer is different.
 
 What's valuable to one customer isn't necessarily going to be valuable to another, even if they're using the same product to solve similar problems.
 

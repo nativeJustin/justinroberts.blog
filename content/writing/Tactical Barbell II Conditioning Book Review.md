@@ -7,9 +7,7 @@ date: 2026-11-29
 
 I think one of the most overlooked aspects of fitness is finding a good balance between strength and conditioning.
 
-I can’t tell you how many people I know who lift weights regularly but don’t do any cardio. Then I’ll take them out for a mile run and they’re absolutely dying.
-
-It’s a mile.
+I’ve known plenty of people who are really strong but rarely do any cardio. Going for a run together has made me realize how different those two aspects of fitness can be.
 
 When I think about my own fitness, I care about how strong I am, how fast I can run, and how long I can sustain a physical effort. I don’t want to be particularly good at one of those things at the expense of the others.
 

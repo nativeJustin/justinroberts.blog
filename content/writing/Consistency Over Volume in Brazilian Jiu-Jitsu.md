@@ -24,7 +24,7 @@ Focusing on one thing worked.
 
 Then my wife and I moved to Boston for work.
 
-There was a Muay Thai gym right down the street from our house, but I didn't really like training there. I was one of the better people in the room, and that bothered me. I knew I was decent at Muay Thai, but I also knew I wasn't good enough to be the person everyone else was looking toward.
+There was a Muay Thai gym right down the street from our house, but I didn't really like training there. I felt pretty comfortable in most of my rounds, but I knew I still had a lot to learn and wanted to be challenged more.
 
 I wanted people around me who were going to push me.
 
@@ -32,9 +32,9 @@ The better Muay Thai gyms were pretty far away, but there was a Jiu-Jitsu gym cl
 
 I trained there for about a year and never got a stripe.
 
-It was a huge gym. There could be 50 people on the mats at once, and the professor didn't really roll with anyone below blue belt. If you were a white belt, it was pretty easy to disappear.
+It was a huge gym. There could be 50 people on the mats at once, and as a white belt I sometimes felt like I got lost in the crowd.
 
-That was similar to my first gym too. My early experience with Jiu-Jitsu was pretty cliquey. If you were a white belt, people didn't really know who you were or take you that seriously. The gyms I've trained at since then haven't felt nearly as much like that.
+That was similar to my first gym too. It took me a while to feel like I was part of the community. I've found that much easier at the gyms I've trained at since then.
 
 Then COVID happened.
 
@@ -42,7 +42,7 @@ About six months into the pandemic, my wife and I moved back to Colorado. Once I
 
 About six months later, I finally got my blue belt.
 
-By then I'd been doing Jiu-Jitsu for a little over two years off and on, and I definitely felt like I was sandbagging. I was submitting blue belts pretty regularly and having an easy time with most white belts.
+By then I'd been doing Jiu-Jitsu for a little over two years off and on. I was starting to feel comfortable rolling with blue belts and felt ready to move up.
 
 From that point on, my training schedule really didn't change much. I kept training two to three days a week.
 

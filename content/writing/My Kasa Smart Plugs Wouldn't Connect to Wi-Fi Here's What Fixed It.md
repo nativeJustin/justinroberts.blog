@@ -24,15 +24,11 @@ After about 40 to 60 seconds, the app would finally give me the option to manual
 
 My first thought was that something was wrong with our router.
 
-We're renting our new place, and the router belongs to our landlord. I figured the issue was probably related to the Wi-Fi configuration since these older Kasa plugs only support 2.4 GHz Wi-Fi, and I knew WPA3 could potentially cause compatibility issues.
+I figured the issue was probably related to the Wi-Fi configuration since these older Kasa plugs only support 2.4 GHz Wi-Fi, and I knew WPA3 could potentially cause compatibility issues.
 
 I started using AI to work through some possible causes, and one theory worth checking was whether the router was using WPA3 instead of WPA2.
 
-The problem was that I couldn't log into the router to check. Our landlord didn't know the administrator password, and apparently it had been changed from the default at some point. We tried figuring out how to recover it, but nobody knew the answers to the security questions either.
-
-So that was fun.
-
-Eventually, I figured out how to run a Wi-Fi scan and check the security protocol without needing access to the router settings.
+Rather than logging into the router, I figured out how to run a Wi-Fi scan and check the security protocol directly.
 
 WPA2.
 
@@ -70,7 +66,7 @@ I entered the password, and the plug connected.
 
 That was it.
 
-I had spent all this time trying to figure out whether the router was using the wrong security protocol, whether I needed access to the administrator settings, or whether something was wrong with the plugs themselves.
+I had spent all this time trying to figure out whether the router was using the wrong security protocol or whether something was wrong with the plugs themselves.
 
 Turns out I just needed to use a different app.
 
@@ -100,7 +96,7 @@ If that doesn't work, there are still a few things worth checking:
 - **App permissions:** Make sure the app has the local network and other permissions it needs to discover devices.
 - **Mobile hotspot:** If you have another phone available, try connecting through its hotspot to help determine whether the problem is specific to your home network.
 
-For me, none of the usual troubleshooting steps worked. I didn't change anything on the router, and I never ended up needing the administrator password.
+For me, none of the usual troubleshooting steps worked. I didn't end up changing any router settings.
 
 I just downloaded Tapo and connected the plugs.
 

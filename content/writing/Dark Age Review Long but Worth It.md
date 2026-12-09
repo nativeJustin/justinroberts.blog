@@ -33,7 +33,7 @@ I am also curious about what happens with Valdir the Unshorn now that he is free
 
 The Victra, Lyria, and Volga storyline worked better than I expected too. They are not three characters I would have thought to put together, but I liked watching them figure each other out while they were stranded on Mars.
 
-Ulysses being nailed to a tree was brutal. I already hated Harmony, so I was fine with Victra and Lyria feeding her to the pitvipers. Part of me still thinks Victra should have just cut her in half with a razor, but either one works.
+What happened to Ulysses was brutal. I already hated Harmony, and by that point I was glad to see Victra and Lyria put an end to her storyline.
 
 Lyria became more interesting to me during this part of the story because she finally started taking action. Now she also has Figment's parasite in her head, and I still do not understand what it is capable of doing. Pax seems to know more about it than he is saying, so I am interested to see where that goes.
 
