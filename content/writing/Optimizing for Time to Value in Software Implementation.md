@@ -47,7 +47,7 @@ Taking on an entire business at once is a beast. There's a lot to build, a lot o
 
 At some point, I started asking myself why we were waiting to get the product in front of people when we could be getting feedback much earlier.
 
-Why wait three to six months to find out that we've been solving the wrong problem?
+Why wait until the end of an implementation to find out that we've been solving the wrong problem?
 
 Some of the customers I work with have smaller divisions within their business, and I like to use those as an entry point. Let's build out what we need to build for that division and get somebody at the company using the product.
 
@@ -59,11 +59,11 @@ It's much easier to work this way when you're not managing feedback from an enti
 
 Consider two hypothetical customers.
 
-Customer A has a single division using the product within 30 days and gradually rolls it out to the rest of the business over six months. Customer B spends six months implementing the product before rolling it out company-wide.
+Customer A has a single division using the product within 30 days and gradually rolls it out to the rest of the business over 90 days. Customer B spends 90 days implementing the product before rolling it out company-wide.
 
-From a project completion standpoint, both implementations took six months.
+From a project completion standpoint, both implementations took 90 days.
 
-But Customer A has spent five of those months actually using the product. We've had time to uncover problems, improve workflows, and build familiarity with the software.
+But Customer A has spent two of those months actually using the product. We've had time to uncover problems, improve workflows, and build familiarity with the software.
 
 Customer B is just beginning that process, except now they're doing it across the entire organization.
 
