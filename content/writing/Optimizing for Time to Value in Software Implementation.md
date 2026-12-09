@@ -22,7 +22,7 @@ One of the things I've noticed working with customers is how large the gap can b
 
 I think leadership often has the best intentions. They want to solve problems for their employees and free them up to focus on other areas of the business. But they don't always have a complete understanding of the processes they're trying to improve.
 
-This is where something like the Five Whys becomes useful.
+This is where I find the thinking behind the Five Whys particularly useful.
 
 A lot of my conversations with customers look something like this:
 
