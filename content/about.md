@@ -18,4 +18,4 @@ I'd wanted to start a blog for four or five years. Then one Thursday night I bou
 
 Now I use it to write about what I'm working on and what I'm learning, whether that happens to be AI, Brazilian Jiu-Jitsu, fitness, a book, a recipe, or something else entirely.
 
-The views I share here are my own and don't necessarily reflect those of my employer.
+The views I share here are my own and don't reflect those of my employer.
