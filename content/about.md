@@ -17,3 +17,5 @@ My wife, Jennifer, and I have moved around quite a bit. At one point we put ever
 I'd wanted to start a blog for four or five years. Then one Thursday night I bought this domain, and by Friday the first version of the site was live.
 
 Now I use it to write about what I'm working on and what I'm learning, whether that happens to be AI, Brazilian Jiu-Jitsu, fitness, a book, a recipe, or something else entirely.
+
+The views I share here are my own and don't necessarily reflect those of my employer.
