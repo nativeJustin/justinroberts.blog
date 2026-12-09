@@ -43,7 +43,7 @@ Instead, I’ve just stayed at 245 for a while.
 
 I’m getting a lot of time under a heavier weight, getting more comfortable with it, and getting more good reps without having to prove every week that I can lift something heavier. I’ve been doing similar things with my squat and deadlift.
 
-I’m still lifting pretty fucking heavy, but I’m not taxing myself as hard.
+I’m still lifting pretty heavy, but I’m not taxing myself as hard.
 
 Then when I do move up, I can make a smaller jump, spend some time there, and do it again.
 
@@ -57,7 +57,7 @@ General Gainz asks more from you.
 
 If you’re going to make decisions based on RPE, bar speed, technique, rep quality, and how you’ve been performing over time, you need to actually know what has been happening in your training.
 
-You have to track your shit.
+You have to track your training.
 
 That was something the book made me think about more than I expected. There’s a lot of work that goes into programming when you’re in charge of it yourself.
 
