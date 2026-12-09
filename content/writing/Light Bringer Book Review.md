@@ -23,17 +23,17 @@ Cassius has been around since the very first book. He and Darrow started as brot
 
 Darrow’s development was another thing I really enjoyed. He’s spent so much of this series being an absolute force of destruction, and for good reason. But you can tell that everything he’s been through has finally started changing how he approaches things. His development of Breath of Stone felt like a pretty good reflection of that. He’s still Darrow, but he’s learning that there might be a better way to do things than just smashing through everyone in front of him.
 
-And speaking of Breath of Stone, the fight with Volsung Fá was fucking sick.
+And speaking of Breath of Stone, the fight with Volsung Fá was awesome.
 
-I will say, though, that fight seemed to go on forever. At a certain point, I was wondering how much longer these two were going to keep beating the shit out of each other. Still, watching Darrow finally take him down was one of my favorite moments in the book.
+I will say, though, that fight seemed to go on forever. At a certain point, I was wondering how much longer these two were going to keep beating each other up. Still, watching Darrow finally take him down was one of my favorite moments in the book.
 
 Atlas was another interesting part of the story. The sheer amount of manipulation that went into his plan for the Rim was crazy. He had so many different people and factions doing exactly what he wanted without them even realizing it. I also loved that Cassius got to be the one to kill him.
 
 Which brings me to Lysander.
 
-What a fucking piece of shit.
+Man, I can't stand this guy.
 
-I’ve gone back and forth on Lysander throughout these books. I could at least understand some of his thinking, even when I didn’t agree with him. But killing Cassius? Are you fucking kidding me?
+I’ve gone back and forth on Lysander throughout these books. I could at least understand some of his thinking, even when I didn’t agree with him. But killing Cassius? Are you kidding me?
 
 Cassius practically raised this kid. He spent years trying to teach him how to be a decent person, and Lysander kills him because Cassius won’t let him walk away with a weapon that could wipe out an entire Color.
 
@@ -49,7 +49,7 @@ Quicksilver’s secret project was another one. The whole generation ship reveal
 
 And then there’s the ending.
 
-I don’t think I felt very satisfied when I finished Light Bringer, but I also don’t think I was supposed to. There’s still so much shit that needs to happen.
+I don’t think I felt very satisfied when I finished Light Bringer, but I also don’t think I was supposed to. There’s still so much that needs to happen.
 
 We barely even touched on Adrius’s clone in this book. What’s going to happen with Atalantia? What’s Lysander going to do with Eidmi? How is Darrow going to get back to Mars and deal with all of this? And where the hell does Diomedes fit into everything that’s coming?
 
