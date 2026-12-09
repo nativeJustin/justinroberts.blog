@@ -12,7 +12,7 @@ I don't necessarily care how quickly we can get an entire company live. I care h
 
 When I think about time to value, I'm looking at the time between when a customer signs a contract and when they first start using the product to solve that problem.
 
-They bought your software for a reason. Maybe they're spending too much time managing compliance, have inefficient business processes, or want their employees spending more time on things that actually generate revenue.
+They bought your software for a reason. Maybe they're spending too much time on manual tasks, have inefficient business processes, or want their employees spending more time on things that actually generate revenue.
 
 Every week that goes by without them using your product is another week they're dealing with the problems they paid you to solve.
 
