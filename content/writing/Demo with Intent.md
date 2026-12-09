@@ -32,7 +32,7 @@ But at our core, we're revenue generators. I think that needs to be our mindset 
 
 I don't think enough people draw the parallels between going on a first date and doing a software demo.
 
-When you go on a first date, you want to put your best foot forward. You want to look good, be personable, and make a good first impression. You're probably not going to spend the first 30 minutes airing all your dirty laundry.
+When you go on a first date, you want to put your best foot forward. You want to look good, be personable, and make a good first impression. You want to spend that time getting to know the other person and having a good conversation.
 
 The same applies to a demo.
 
@@ -64,11 +64,11 @@ Before I start building out a demo, I want to understand what problems the custo
 
 From there, I'll spend some time researching their industry.
 
-I recently had to put together a demo for a company operating in the healthcare space. I don't know a whole lot about healthcare, so I spent some time researching what goes into hiring somebody in that industry.
+If I'm putting together a demo for a company in an industry I'm unfamiliar with, I'll spend some time learning how that type of business operates.
 
-What kinds of people are they hiring? What certifications do those people need? What documents need to be collected? What needs to be verified before somebody can start working?
+What does a typical day look like for the people using the software? What information do they need to do their jobs? Who else is involved in the process? Where do things tend to get held up?
 
-I don't need to become an expert in healthcare to do a good demo for a healthcare company. But I do need to understand enough about their business to put together something that's relevant to them.
+I don't need to become an expert in their industry to do a good demo. But I do need to understand enough about their business to put together something that's relevant to them.
 
 ### 2. Understand where your product fits
 
@@ -88,7 +88,7 @@ Understanding where your product fits into a customer's existing business proces
 
 I like building out bespoke demo environments.
 
-If I'm demoing to a healthcare company, I want the forms, documents, workflows, and data in that environment to be applicable to a healthcare company.
+I want the workflows and mock data in that environment to look like something the customer would actually encounter in their business.
 
 I'll even go as far as customizing the branding of the environment.
 
@@ -134,9 +134,9 @@ As much as I believe in preparing for demos, I also think you can make a demo to
 
 You need to be flexible enough to deviate from whatever you had planned.
 
-I was doing a demo recently where somebody asked to see something I hadn't built into that particular demo environment. I had another environment where I had already set it up, so I switched over to that account and walked them through it.
+If somebody asks to see something I haven't built into that particular demo environment, I might switch to another environment where I already have it set up.
 
-It wasn't part of my plan, but it was something they were interested in seeing.
+It might not be part of my plan, but it's something they're interested in seeing.
 
 When somebody asks you a question during a demo, they're giving you a little more insight into what they care about. Sometimes that's more valuable than whatever you were planning on showing them next.
 
