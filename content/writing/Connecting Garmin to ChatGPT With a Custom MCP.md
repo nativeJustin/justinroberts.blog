@@ -6,15 +6,19 @@ date: 2026-12-19
 description: "How I built a custom MCP server to connect Garmin Connect to ChatGPT, with separate connections for my wife and me, in about an hour."
 ---
 
-I woke up this morning and, while lying in bed, started thinking about how nice it would be if I could pull all my Garmin data into ChatGPT.
+I've been wanting to build an integration between Garmin Connect and ChatGPT for probably a year now.
 
-I wear my Garmin every day. I track my workouts, sleep, heart rate, HRV, and a bunch of other metrics that I like to look at.
+I wear my Garmin every day. I track my workouts, sleep, heart rate, HRV, and a bunch of other metrics that I'd love to be able to analyze with the AI tools I already use.
 
-It would be nice to have a conversation about that data without having to take a bunch of screenshots of Garmin Connect and upload them to ChatGPT.
+The problem has always been getting access to my data.
 
-One of the things I periodically do with software I use is check whether they have APIs.
+Garmin has had APIs for other businesses to integrate with, but getting official API access to your own data as an individual hasn't been nearly as straightforward.
 
-So naturally, that's what I did this morning.
+I've always assumed Garmin would rather have me use their own tools to analyze that data, especially now that they're building out their own AI offerings. I don't know if that's actually why, but it's been a little frustrating.
+
+Every so often I'll go back and check whether anything has changed.
+
+This morning I was lying in bed and started thinking about it again. I figured I'd take another look.
 
 Turns out Garmin has a [Personal API](https://developer.garmin.com/gc-developer-program/personal/personal-faq/).
 
@@ -26,15 +30,13 @@ Well, now I had something to do this morning.
 
 When I'm working in Claude Code, I'll oftentimes set up environment variables with API keys and have Claude interact with APIs directly.
 
-But I wanted to be able to do this within ChatGPT, particularly from my phone.
+I could've done the same thing with Garmin, but I wanted to be able to pull that data into ChatGPT from my phone just as easily as I could from my computer.
 
-After looking into my options, I figured the best way to go about it was to build my own MCP server.
+A remote MCP server made the most sense for what I was trying to do.
 
-MCP stands for Model Context Protocol. Essentially, it gives AI applications a standardized way to interact with external tools and data sources.
+For anybody unfamiliar with MCP (Model Context Protocol), it's a standard that allows AI applications to discover and interact with external tools.
 
-If Garmin already has an API with all these endpoints documented, why not build an MCP server that exposes them as tools and connect it to ChatGPT as a custom plugin?
-
-So that's what I did.
+Garmin had already documented the endpoints I needed. I just needed to expose them as tools, figure out authentication, and deploy the server somewhere ChatGPT could access it.
 
 I worked with ChatGPT to build the server in TypeScript, put the code in a GitHub repository, and deployed it to Cloudflare Workers.
 
@@ -96,11 +98,11 @@ A few years ago, this would've been one of those side projects I worked on over 
 
 And realistically, I probably wouldn't have done it. As much as I wanted access to my Garmin data, I don't think I would've wanted it badly enough to spend several weekends building an integration.
 
-But in about an hour this morning, I went from wondering whether Garmin had an API to having two independently deployed MCP servers, OAuth authentication, 18 passing automated tests, and a working integration that both my wife and I can use.
+But in about an hour this morning, I went from finally getting access to Garmin's API to having two independently deployed MCP servers, OAuth authentication, 18 passing automated tests, and a working integration that both my wife and I can use.
 
 I think what excites me most about AI is how many of these little ideas that I otherwise wouldn't have pursued are now worth exploring.
 
-I'm still pretty impressed by the fact that I can wake up on a Saturday morning, have some random thought about my Garmin, and an hour later have built a piece of software that solves that problem.
+It's kind of funny when you think about it. The part of this project that took the longest was waiting on Garmin.
 
 What a cool time to be working in tech.
 
