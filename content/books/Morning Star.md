@@ -9,7 +9,7 @@ series: Red Rising
 series_order: 3
 year_read: 2026
 rating: 5
-status: reading
+status: read
 started: 2026-05-07
 cover: "covers/moriningstar.webp"
 ---

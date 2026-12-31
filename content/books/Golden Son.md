@@ -9,7 +9,7 @@ series: Red Rising
 series_order: 2
 year_read: 2026
 rating: 5
-status: reading
+status: read
 started: 2026-04-25
 cover: "covers/goldenson.webp"
 ---
