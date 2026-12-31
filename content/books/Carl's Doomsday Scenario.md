@@ -8,6 +8,7 @@ genre: Fiction
 series: Dungeon Crawler Carl
 series_order: 2
 year_read: 2026
+rating: 5
 status: read
 review_pending: true
 cover: "covers/carls-doomsday-scenario.webp"
